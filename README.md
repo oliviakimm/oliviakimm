@@ -1,6 +1,5 @@
 - hey! i’m @oliviakimm
-- i’m interested in java and c++
-- i’m currently learning python
+- i'm a product designer and also do frontend projects
 🌱
 
 
