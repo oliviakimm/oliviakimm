@@ -1,5 +1,5 @@
 - hey! i’m @oliviakimm
-- i'm a product designer and also do frontend projects
+- i'm a product designer and also do front-end projects
 🌱
 
 
